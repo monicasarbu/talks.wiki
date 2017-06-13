@@ -1,3 +1,5 @@
-From guessing a weak password to exploiting zero-day vulnerabilities, there are a lot of ways attackers can get into your private networks. So even if you follow all the best security practices, there’s a good chance you will face a security incident sooner or later. The questions are: how quickly will you find out? how will you respond? how will you know which systems are compromised? 
+From guessing a weak password to exploiting zero-day vulnerabilities, there are a lot of ways attackers can get into your private network. Even if you follow all the best security practices, there’s a good chance you will face a security incident sooner or later. The questions are: how quickly will you find out? how will you respond? how will you know which systems are compromised? How fast you can find out makes the difference between a catastrophe and a minor incident.
 
-In this talk, we’ll show you how to use the Elastic Stack, and in particular Beats, to detect security breaches. 
+This talk will show you what can you do to discover the security breaches as soon as possible by using a Logging and Monitoring system, exemplifying with the Elastic Stack.
+
+
