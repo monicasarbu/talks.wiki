@@ -9,16 +9,19 @@ One of the things she learned during her experience is the value of 1:1 mentorsh
 The talk will have the following structure:
 
 The open-source development model
-Constraints: multiple locations, multiple timezones, reduced hours
-Characteristics: async communication, PRs, code reviews
-Benefits: scalability, sense of accomplishment, leadership
-Concerns: inclusion, lack of professionalism 
+
+- Constraints: multiple locations, multiple timezones, reduced hours
+- Characteristics: async communication, PRs, code reviews
+- Benefits: scalability, sense of accomplishment, leadership
+- Concerns: inclusion, lack of professionalism 
+
 The open-source development model for teams:
-Autonomy, flexible working schedule
-Favor async communication, but still take advantage of the technology
-How can you still do performance management? Don’t count PRs
+- Autonomy, flexible working schedule
+- In favor of async communication, but still take advantage of the technology
+- How can you still do performance management? Don’t count PRs
+
 Mentorship
-The value of mentorship for increasing diversity and inclusivity
-The mission of tupu.io and how you can help as well
+- The value of mentorship for increasing diversity and inclusivity
+- The mission of tupu.io and how you can help as well
 
 
